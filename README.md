@@ -35,15 +35,16 @@ This repository tracks hands-on exercises and engineering projects covering mode
 Course-c-professionals/
 ├── Daily/
 │   └── Dec07_Introduction/
-│       └── factorial.c        # Day 01 — Intro to C, data type sizes & factorial lab
+│       ├── README.md          # Day 01 session summary (LMS, SDLC, test cases, GDB)
+│       └── factorial.c        # Day 01 — Factorial lab (bounds, abs(), unsigned long)
 └── README.md
 ```
 
 ### Daily Practice Log
 
-| Date | Directory | Summary |
+| Date | Notes & Code | Topics Covered |
 | :--- | :--- | :--- |
-| Dec 07 | [`Daily/Dec07_Introduction`](Daily/Dec07_Introduction) | Introduction to C, inspecting `sizeof(int)` / `sizeof(unsigned long)`, input bounds validation, and factorial calculation (`factorial.c`) |
+| Dec 07 | [Day 01 Notes](Daily/Dec07_Introduction/README.md) · [`factorial.c`](Daily/Dec07_Introduction/factorial.c) | LMS & Linux/GCC setup, industry vs. academics & full SDLC, boundary/equivalence test case design, and live GDB debugging (`-g`, `break`, `next`, `step`, `print`, fixing loop, negative input via `abs()`, and overflow via `unsigned long`) |
 
 ---
 
